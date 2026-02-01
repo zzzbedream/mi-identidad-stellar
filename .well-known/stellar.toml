@@ -1,0 +1,6 @@
+ACCOUNTS=["GBP77NJNG3A6AC3UTKXAX6G6FOPIRPDFEWVXPNTVCETETTJOQJH3QFZ3"]
+
+[DOCUMENTATION]
+ORG_NAME="3zbd Solutions"
+ORG_URL="https://mi-identidad-stellar.vercel.app"
+ORG_DESCRIPTION="Proyecto de identidad Stellar para LegalTech"
